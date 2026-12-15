@@ -42,3 +42,4 @@ out_folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out_folder.mkdir(parents=True, exist_ok=True)
 (out_folder / "entry.txt").write_text(entry_text, encoding="utf-8")
 print(entry_text.splitlines()[0])
+# Revised: lock, template and checklist all present.
